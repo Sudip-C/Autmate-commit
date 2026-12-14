@@ -913,6 +913,14 @@
       "dayOfYear": 347,
       "source": "schedule",
       "note": "Automated daily development check-in"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Monday",
+      "isoWeek": "2026-W51",
+      "dayOfYear": 348,
+      "source": "schedule",
+      "note": "Automated daily development check-in"
     }
   ]
 }
