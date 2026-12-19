@@ -961,6 +961,14 @@
       "dayOfYear": 353,
       "source": "schedule",
       "note": "Automated daily development check-in"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "isoWeek": "2026-W51",
+      "dayOfYear": 354,
+      "source": "schedule",
+      "note": "Automated daily development check-in"
     }
   ]
 }
