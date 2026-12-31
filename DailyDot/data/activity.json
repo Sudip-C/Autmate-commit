@@ -1057,6 +1057,14 @@
       "dayOfYear": 365,
       "source": "schedule",
       "note": "Automated daily development check-in"
+    },
+    {
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "isoWeek": "2026-W53",
+      "dayOfYear": 1,
+      "source": "schedule",
+      "note": "Automated daily development check-in"
     }
   ]
 }
